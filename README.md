@@ -1,6 +1,6 @@
 Headline:
 <br>
-AI/ML Engineering Student | Computer Vision | RAG Systems | Deep Learning
+AI/ML Engineering Student | AI Engineering | GEN AI | Deep Learning
 <br>
 <br>
 About Me:
@@ -13,11 +13,9 @@ I'm currently focused on:
 <br>
 Artificial Intelligence & Machine Learning
 <br>
-Computer Vision
+AI Engineering
 <br>
-Retrieval-Augmented Generation (RAG)
-<br>
-Deep Learning with PyTorch
+GEN AI
 <br>
 MLOps and Deployment
 <br>
@@ -64,12 +62,7 @@ Goals for 2027
 <br>
 AI/ML Internship
 <br>
-Top Kaggle Competition Finish
-<br>
-Open Source Contributions
-<br>
-Advanced Computer Vision Projects
-<br>
+Having business soft skills along with tech ones
 <br>
 Connect
 <br>
